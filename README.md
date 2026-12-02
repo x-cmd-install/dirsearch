@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,137 · **Forks**: 2,465 · **Open issues**: 605 · **Contributors**: 95
+- **Stars**: 15,143 · **Forks**: 2,466 · **Open issues**: 605 · **Contributors**: 95
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 931 · **Open PRs**: 9 · **Closed issues**: 589 · **Open issues**: 16 · **Commits**: 3038
+- **Releases**: 17 · **Merged PRs**: 931 · **Open PRs**: 14 · **Closed issues**: 589 · **Open issues**: 16 · **Commits**: 3038
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 1 | 3 | 0 | 2 | 0 |
-| last60d | 2026-10-02 | 0 | 35 | 7 | 1 | 2 | 13 |
-| 90d | 2026-09-02 | 0 | 127 | 7 | 2 | 5 | 145 |
-| last180d | 2026-06-04 | 1 | 163 | 9 | 11 | 8 | 226 |
-| 360d | 2025-12-06 | 1 | 211 | 9 | 17 | 8 | 317 |
-| last720d | 2024-12-11 | 1 | 223 | 9 | 46 | 9 | 552 |
+| 30d | 2026-11-02 | 0 | 0 | 8 | 0 | 2 | 0 |
+| last60d | 2026-10-03 | 0 | 25 | 12 | 1 | 2 | 13 |
+| 90d | 2026-09-03 | 0 | 123 | 12 | 2 | 5 | 145 |
+| last180d | 2026-06-05 | 1 | 163 | 14 | 10 | 8 | 226 |
+| 360d | 2025-12-07 | 1 | 211 | 14 | 17 | 8 | 317 |
+| last720d | 2024-12-12 | 1 | 223 | 14 | 46 | 9 | 552 |
 
 ## Release assets
 
@@ -112,4 +112,4 @@ Install metadata for dirsearch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:59:31Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:14:08Z._

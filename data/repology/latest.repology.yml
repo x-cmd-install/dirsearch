@@ -1,17 +1,27 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: aur
   srcname: dirsearch
-  binnames:
-    - dirsearch
+  binname: dirsearch
   visiblename: dirsearch
-  version: 0.4.4
-  origversion: 0.4.4-3.1
+  version: 0.4.3
+  origversion: 0.4.3-5
   status: outdated
+  summary: Web path scanner/fuzzer, written in Python
   maintainers:
-    - team+pkg-security@tracker.debian.org
-    - claystan97@gmail.com
-  categories:
-    - misc
+    - levitating@aur
+  licenses:
+    - GPL-2.0-only
+- repo: aur
+  srcname: dirsearch-git
+  binname: dirsearch-git
+  visiblename: dirsearch-git
+  version: 0.4.2.r298.ec05dec
+  origversion: 1:0.4.2.r298.ec05dec-1
+  status: rolling
+  summary: Web path scanner/fuzzer, written in Python
+  maintainers:
+    - fallback-mnt-aur@repology
+  licenses:
+    - GPL2
 - repo: backbox_7
   srcname: dirsearch
   binnames:
@@ -38,50 +48,12 @@
     - claystan97@gmail.com
   categories:
     - misc
-- repo: kali_rolling
-  subrepo: main
-  srcname: dirsearch
-  binnames:
-    - dirsearch
-  visiblename: dirsearch
-  version: 0.4.4
-  origversion: 0.4.4-3.1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - claystan97@gmail.com
-  categories:
-    - misc
-- repo: aur
-  srcname: dirsearch
-  binname: dirsearch
-  visiblename: dirsearch
-  version: 0.4.3
-  origversion: 0.4.3-5
-  status: outdated
-  summary: Web path scanner/fuzzer, written in Python
-  maintainers:
-    - levitating@aur
-  licenses:
-    - GPL-2.0-only
-- repo: aur
-  srcname: dirsearch-git
-  binname: dirsearch-git
-  visiblename: dirsearch-git
-  version: 0.4.2.r298.ec05dec
-  origversion: 1:0.4.2.r298.ec05dec-1
-  status: rolling
-  summary: Web path scanner/fuzzer, written in Python
-  maintainers:
-    - fallback-mnt-aur@repology
-  licenses:
-    - GPL2
 - repo: blackarch
   srcname: dirsearch
   binname: dirsearch
   visiblename: dirsearch
-  version: 3038.461705af
-  origversion: 3038.461705af-1
+  version: 3042.7af7f692
+  origversion: 3042.7af7f692-1
   status: ignored
   summary: HTTP(S) directory/file brute forcer.
   licenses:
@@ -156,6 +128,45 @@
     - claystan97@gmail.com
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: dirsearch
+  binnames:
+    - dirsearch
+  visiblename: dirsearch
+  version: 0.4.4
+  origversion: 0.4.4-3.1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - claystan97@gmail.com
+  categories:
+    - misc
+- repo: kali_rolling
+  subrepo: main
+  srcname: dirsearch
+  binnames:
+    - dirsearch
+  visiblename: dirsearch
+  version: 0.4.4
+  origversion: 0.4.4-3.1
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - claystan97@gmail.com
+  categories:
+    - misc
+- repo: nix_stable_26_11
+  srcname: dirsearch
+  visiblename: dirsearch
+  version: 0.5.0
+  origversion: null
+  status: newest
+  summary: Command-line tool for brute-forcing directories and files in webservers, AKA a web path scanner
+  maintainers:
+    - nix@dev.quantenzitrone.eu
+  licenses:
+    - GPL-2.0-only
 - repo: nix_unstable
   srcname: dirsearch
   visiblename: dirsearch
@@ -168,7 +179,7 @@
   licenses:
     - GPL-2.0-only
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: dirsearch
   binnames:
     - dirsearch
@@ -182,7 +193,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: dirsearch
   binnames:
     - dirsearch

@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,158 · **Forks**: 2,469 · **Open issues**: 605 · **Contributors**: 95
+- **Stars**: 15,163 · **Forks**: 2,467 · **Open issues**: 605 · **Contributors**: 95
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 2 | 6 | 0 | 0 | 2 |
-| last60d | 2026-10-10 | 0 | 10 | 11 | 1 | 2 | 12 |
-| 90d | 2026-09-10 | 0 | 107 | 11 | 2 | 4 | 107 |
-| last180d | 2026-06-12 | 1 | 159 | 11 | 9 | 8 | 227 |
-| 360d | 2025-12-14 | 1 | 213 | 13 | 17 | 8 | 319 |
-| last720d | 2024-12-19 | 1 | 224 | 13 | 45 | 9 | 547 |
+| 30d | 2026-11-10 | 0 | 2 | 5 | 0 | 0 | 2 |
+| last60d | 2026-10-11 | 0 | 10 | 11 | 1 | 2 | 12 |
+| 90d | 2026-09-11 | 0 | 95 | 11 | 2 | 4 | 107 |
+| last180d | 2026-06-13 | 1 | 159 | 11 | 9 | 8 | 227 |
+| 360d | 2025-12-15 | 1 | 213 | 13 | 17 | 8 | 319 |
+| last720d | 2024-12-20 | 1 | 224 | 13 | 45 | 9 | 547 |
 
 ## Release assets
 
@@ -103,19 +103,6 @@ Lowest-scoring checks:
 | [dirsearch-v0.5.0-windows-x64-threaded.exe](https://github.com/maurosoria/dirsearch/releases/download/v0.5.0/dirsearch-v0.5.0-windows-x64-threaded.exe) | 28.0 MiB | `native/win/x64` |
 | [SHA256SUMS.txt](https://github.com/maurosoria/dirsearch/releases/download/v0.5.0/SHA256SUMS.txt) | 3.6 KiB | `other` |
 
-## Distribution status
-
-Reported by **27** distros on [repology.org](https://repology.org/project/dirsearch). **2** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.4.4` | ⚠️ outdated |
-| Debian 14 | `0.4.4` | ⚠️ outdated |
-| Debian 13 | `0.4.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.4.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.4.3` | ⚠️ outdated |
-| Nix unstable | `0.5.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for dirsearch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dirsearch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -125,4 +112,4 @@ Install metadata for dirsearch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:19:41Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:58:45Z._

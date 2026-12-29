@@ -14,11 +14,11 @@ x install dirsearch
 
 ## Code insight
 
-Total: **45,840** lines of code across **258** files in the top 5 languages.
+Total: **45,923** lines of code across **258** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 38,417 | 1,528 | 6,602 | 235 |
+| Python | 38,500 | 1,528 | 6,621 | 235 |
 | Rust | 6,869 | 45 | 625 | 18 |
 | RPMSpecfile | 122 | 13 | 15 | 1 |
 | Sh | 119 | 1 | 24 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.0` (2026-08-14)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-28
 - **Assets in release**: 34
 
 ## Popularity
 
-- **Stars**: 15,208 · **Forks**: 2,473 · **Open issues**: 607 · **Contributors**: 98
+- **Stars**: 15,208 · **Forks**: 2,472 · **Open issues**: 607 · **Contributors**: 98
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 939 · **Open PRs**: 19 · **Closed issues**: 589 · **Open issues**: 18 · **Commits**: 3058
+- **Releases**: 17 · **Merged PRs**: 940 · **Open PRs**: 19 · **Closed issues**: 589 · **Open issues**: 18 · **Commits**: 3061
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 7 | 13 | 0 | 2 | 6 |
-| last60d | 2026-10-29 | 0 | 10 | 16 | 1 | 4 | 11 |
-| 90d | 2026-09-29 | 0 | 46 | 17 | 1 | 5 | 36 |
-| last180d | 2026-07-01 | 1 | 164 | 17 | 9 | 10 | 235 |
-| 360d | 2026-01-02 | 1 | 219 | 19 | 15 | 10 | 327 |
-| last720d | 2025-01-07 | 1 | 230 | 19 | 44 | 11 | 561 |
+| 30d | 2026-11-29 | 0 | 8 | 13 | 0 | 2 | 8 |
+| last60d | 2026-10-30 | 0 | 11 | 16 | 1 | 4 | 13 |
+| 90d | 2026-09-30 | 0 | 45 | 17 | 1 | 4 | 38 |
+| last180d | 2026-07-02 | 1 | 165 | 17 | 9 | 10 | 237 |
+| 360d | 2026-01-03 | 1 | 219 | 19 | 15 | 10 | 329 |
+| last720d | 2025-01-08 | 1 | 231 | 19 | 44 | 11 | 564 |
 
 ## Release assets
 
@@ -112,4 +112,4 @@ Install metadata for dirsearch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:44:22Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:43:54Z._
